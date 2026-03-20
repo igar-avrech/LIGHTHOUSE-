@@ -1,0 +1,51 @@
+/* Add this to your existing globals.css */
+
+/* ── Google Fonts ─────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+/* ── Migdalor CSS Variables ───────────────────────────── */
+:root {
+  --teal: #1a6e6e;
+  --teal-mid: #2a8e8e;
+  --teal-lt: #dff0f0;
+  --gold: #a07828;
+  --gold-lt: #faf3e0;
+  --ink: #1a1410;
+  --ink-60: rgba(26, 20, 16, 0.6);
+  --ink-30: rgba(26, 20, 16, 0.3);
+  --ink-10: rgba(26, 20, 16, 0.07);
+  --bg: #f4efe8;
+  --bg-surface: #fdfaf6;
+  --border: #e4dcd0;
+  --border-md: #c8bfb0;
+  --rose: #b05565;
+}
+
+/* ── Base ─────────────────────────────────────────────── */
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Heebo', 'Assistant', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Mobile: space for fixed bottom nav ──────────────── */
+@media (max-width: 768px) {
+  main {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ── Scrollbar (desktop) ─────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-md); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--teal-mid); }
+
+/* ── Links default ───────────────────────────────────── */
+a { color: inherit; }
